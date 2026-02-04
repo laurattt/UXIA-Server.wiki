@@ -1,5 +1,5 @@
 Welcome to the UXIA-SERVIDOR wiki!
-<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/100d648e-8d0f-4198-9bdb-0efa8c9dedda" />
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/100d648e-8d0f-4198-9bdb-0efa8c9dedda" />
 
 # DIAGRAMA BASE DE DATOS
 
