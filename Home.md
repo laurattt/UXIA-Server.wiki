@@ -11,7 +11,6 @@ Welcome to the UXIA-SERVIDOR wiki!
 
 # Entidades Sequelize
 
-## USER
 ```javascript
 const user = sequelize.define('User', {
     user_id: {
@@ -64,8 +63,7 @@ const user = sequelize.define('User', {
     tableName: 'users'
 });
 
-## REQUEST
-```javascript
+
 const request = sequelize.define('Request', {
     request_id: {
         type: DataTypes.INTEGER,
@@ -103,8 +101,7 @@ const request = sequelize.define('Request', {
     tableName: 'requests'
 });
 
-## RESPONSE
-```javascript
+
 const response = sequelize.define('Response', {
     response_id: {
         type: DataTypes.INTEGER,
@@ -154,8 +151,7 @@ const image = sequelize.define('Image', {
     tableName: 'images'
 });
 
-## RELACIONES
-```javascript
+
 user.hasMany(request, { foreignKey: 'user_id' });
 request.belongsTo(user, { foreignKey: 'user_id' });
 
