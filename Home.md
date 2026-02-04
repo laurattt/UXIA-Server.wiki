@@ -9,7 +9,9 @@ Welcome to the UXIA-SERVIDOR wiki!
 <img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/d6c84627-ac87-42c5-9566-c925aacd5bac" />
 
 
-# Entidades Sequelize:
+# Entidades Sequelize
+
+```javascript
 ////////////////////////////
 //////    TABLAS     ///////
 ////////////////////////////
@@ -170,3 +172,4 @@ request.hasOne(image, { foreignKey: 'request_id' });
 image.belongsTo(request, { foreignKey: 'request_id' });
 
 module.exports = { sequelize, user, request, response, image };
+
