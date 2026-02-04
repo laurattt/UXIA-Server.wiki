@@ -1,4 +1,3 @@
-Welcome to the DoxIA_SERVIDOR wiki!
+Welcome to the UXIA-SERVIDOR wiki!
 
-
-add diagrama, explicacion y blablabla
+<img width="1170" height="1149" alt="image" src="https://github.com/user-attachments/assets/d6c84627-ac87-42c5-9566-c925aacd5bac" />
